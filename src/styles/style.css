@@ -1,0 +1,681 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: pixelated;
+}
+
+body {
+  font-family: 'Courier New', 'Press Start 2P', 'VT323', monospace;
+  background: #d4c4a8;
+  background-image: 
+    linear-gradient(#7cb518 2px, transparent 2px),
+    linear-gradient(90deg, #7cb518 2px, transparent 2px);
+  background-size: 40px 40px;
+  min-height: 100vh;
+  color: #2c2c2c;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.pixel-border {
+  background: #f5e6d3;
+  border: 4px solid #b8a99a;
+  box-shadow: 
+    8px 8px 0 #7a6b5d,
+    inset 2px 2px 0 #fff8f0,
+    inset -2px -2px 0 #b8a99a;
+  padding: 30px;
+  image-rendering: crisp-edges;
+}
+
+nav {
+  background: #4a4a4a;
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 4px solid #2a2a2a;
+  box-shadow: 0 4px 0 #1a1a1a;
+}
+
+nav h2 {
+  color: #ffb347;
+  font-size: 1.5rem;
+  font-family: 'Courier New', monospace;
+  text-shadow: 3px 3px 0 #2a2a2a;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #f5e6d3;
+  text-decoration: none;
+  padding: 6px 12px;
+  background: #2a2a2a;
+  border: 2px solid #6a6a6a;
+  font-family: monospace;
+  font-weight: bold;
+  transition: all 0.1s;
+}
+
+.nav-links a:hover {
+  background: #ffb347;
+  color: #2a2a2a;
+  transform: translateY(-2px);
+}
+
+.user-email {
+  color: #7cb518;
+  padding: 6px 12px;
+  background: #2a2a2a;
+  border: 2px solid #6a6a6a;
+  font-family: monospace;
+}
+
+.pixel-title {
+  text-align: center;
+  font-size: 28px;
+  font-family: 'Courier New', monospace;
+  color: #4a4a4a;
+  text-shadow: 3px 3px 0 #d4c4a8;
+  background: #ffe4c4;
+  display: inline-block;
+  padding: 10px 20px;
+  border: 3px solid #b8a99a;
+  box-shadow: 4px 4px 0 #7a6b5d;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  font-family: monospace;
+  color: #4a4a4a;
+  margin-bottom: 20px;
+}
+
+.category-badge {
+  text-align: center;
+  background: #ffb347;
+  color: #2a2a2a;
+  padding: 8px;
+  margin: 15px 0;
+  border: 3px solid #2a2a2a;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.category-icon {
+  margin-right: 10px;
+}
+
+.game-area {
+  text-align: center;
+  padding: 20px;
+}
+
+.score-panel {
+  background: #ffe4c4;
+  padding: 15px;
+  border: 3px solid #b8a99a;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.score-label {
+  color: #4a4a4a;
+  letter-spacing: 3px;
+}
+
+.score-value {
+  color: #ff6b6b;
+  font-size: 32px;
+  background: #2a2a2a;
+  padding: 5px 15px;
+  border: 2px solid #6a6a6a;
+}
+
+.attempts-panel {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  letter-spacing: 8px;
+}
+
+.heart-pixel {
+  color: #ff6b6b;
+  font-size: 20px;
+}
+
+.heart-pixel-empty {
+  color: #4a4a4a;
+  font-size: 20px;
+}
+
+.word-display {
+  font-size: 36px;
+  letter-spacing: 15px;
+  font-family: 'Courier New', monospace;
+  background: #2a2a2a;
+  color: #ffb347;
+  padding: 20px;
+  margin: 20px 0;
+  border: 4px solid #6a6a6a;
+  box-shadow: inset 2px 2px 0 #1a1a1a;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.clue-area {
+  margin: 20px 0;
+}
+
+.clue-text {
+  background: #ffe4c4;
+  padding: 15px;
+  margin-top: 10px;
+  border: 3px solid #b8a99a;
+  font-size: 16px;
+  font-family: monospace;
+  text-align: left;
+}
+
+.pixel-btn {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 10px 20px;
+  background: #7a6b5d;
+  color: #f5e6d3;
+  border: 3px solid #b8a99a;
+  cursor: pointer;
+  transition: all 0.05s linear;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.pixel-btn:hover {
+  background: #ffb347;
+  color: #2a2a2a;
+  transform: translate(-2px, -2px);
+  border-color: #ffd700;
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+}
+
+.pixel-btn.primary {
+  background: #4a90d9;
+  border-color: #6ab0ff;
+}
+
+.pixel-btn.hint {
+  background: #b8a99a;
+}
+
+.pixel-btn.skip {
+  background: #4a4a4a;
+}
+
+.clue-btn {
+  width: 100%;
+  background: #2a2a2a;
+}
+
+.pixel-input {
+  width: 100%;
+  padding: 15px;
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  background: #2a2a2a;
+  color: #ffb347;
+  border: 4px solid #6a6a6a;
+  box-shadow: inset 2px 2px 0 #1a1a1a;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.pixel-input:focus {
+  outline: none;
+  border-color: #ffb347;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.message-area {
+  margin-top: 20px;
+  padding: 15px;
+  background: #2a2a2a;
+  border: 3px solid #ffb347;
+}
+
+.game-message {
+  color: #ffb347;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.leaderboard {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: monospace;
+}
+
+.leaderboard th,
+.leaderboard td {
+  padding: 10px;
+  text-align: left;
+  border: 2px solid #b8a99a;
+}
+
+.leaderboard th {
+  background: #4a4a4a;
+  color: #f5e6d3;
+}
+
+.leaderboard tr:nth-child(even) {
+  background: #ffe4c4;
+}
+
+.leaderboard tr:hover {
+  background: #ffb347;
+  color: #2a2a2a;
+}
+
+.profile-card,
+.settings-card {
+  padding: 20px;
+  background: #ffe4c4;
+  border: 4px solid #b8a99a;
+  margin-top: 20px;
+}
+
+.profile-card p {
+  margin: 15px 0;
+  font-size: 14px;
+  font-family: monospace;
+  border-bottom: 1px dotted #b8a99a;
+  padding: 5px;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin: 10px 0;
+  background: #f5e6d3;
+  border: 3px solid #b8a99a;
+  cursor: pointer;
+}
+
+.setting-item input {
+  width: auto;
+  transform: scale(1.2);
+}
+
+.logout-btn {
+  background: #4a4a4a;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.logout-btn:hover {
+  background: #ff6b6b;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: #2a2a2a;
+  color: #ffb347;
+  border: 3px solid #6a6a6a;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+button {
+  font-family: 'Courier New', monospace;
+  padding: 10px 20px;
+  background: #4a90d9;
+  color: white;
+  border: 3px solid #6ab0ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+a {
+  color: #ffb347;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #ffd700;
+}
+
+input[type="password"] {
+  letter-spacing: 2px;
+}
+
+button:hover {
+  background: #ffb347;
+  border-color: #ffd700;
+}
+
+.error {
+  color: #ff6b6b;
+  text-align: center;
+  margin: 10px 0;
+  font-family: monospace;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .nav-links {
+    justify-content: center;
+  }
+  
+  .word-display {
+    font-size: 20px;
+    letter-spacing: 8px;
+  }
+  
+  .pixel-title {
+    font-size: 18px;
+  }
+  
+  .button-group {
+    flex-direction: column;
+  }
+  
+  .pixel-btn {
+    width: 100%;
+  }
+
+  /* ============================================
+   NIGHT MODE (DARK MODE) - Complete Theme
+   ============================================ */
+
+body.dark-mode {
+  background: #0f0f1a;
+  background-image: 
+    linear-gradient(#1a1a2e 2px, transparent 2px),
+    linear-gradient(90deg, #1a1a2e 2px, transparent 2px);
+  background-size: 40px 40px;
+  color: #e0e0e0;
+}
+
+/* Dark Mode - Pixel Border */
+body.dark-mode .pixel-border {
+  background: #1a1a2e;
+  border: 4px solid #4a4a6e;
+  box-shadow: 
+    8px 8px 0 #0a0a15,
+    inset 2px 2px 0 #2a2a3e,
+    inset -2px -2px 0 #2a2a3e;
+}
+
+/* Dark Mode - Navigation */
+body.dark-mode nav {
+  background: #0a0a15;
+  border-bottom: 4px solid #4a4a6e;
+  box-shadow: 0 4px 0 #05050a;
+}
+
+body.dark-mode nav h2 {
+  color: #a855f7;
+  text-shadow: 3px 3px 0 #0a0a15;
+}
+
+body.dark-mode .nav-links a {
+  background: #1a1a2e;
+  border: 2px solid #4a4a6e;
+  color: #c4a0ff;
+}
+
+body.dark-mode .nav-links a:hover {
+  background: #a855f7;
+  color: #0a0a15;
+}
+
+body.dark-mode .user-email {
+  color: #a855f7;
+  background: #1a1a2e;
+  border: 2px solid #4a4a6e;
+}
+
+/* Dark Mode - Titles */
+body.dark-mode .pixel-title {
+  color: #c4a0ff;
+  text-shadow: 3px 3px 0 #0a0a15;
+  background: #1a1a2e;
+  border: 3px solid #4a4a6e;
+  box-shadow: 4px 4px 0 #0a0a15;
+}
+
+body.dark-mode h1 {
+  color: #c4a0ff;
+}
+
+/* Dark Mode - Category Badge */
+body.dark-mode .category-badge {
+  background: #4a4a6e;
+  color: #c4a0ff;
+  border: 3px solid #6a6a8e;
+}
+
+/* Dark Mode - Score Panel */
+body.dark-mode .score-panel {
+  background: #1a1a2e;
+  border: 3px solid #4a4a6e;
+}
+
+body.dark-mode .score-label {
+  color: #c4a0ff;
+}
+
+body.dark-mode .score-value {
+  color: #f87171;
+  background: #0a0a15;
+  border: 2px solid #4a4a6e;
+}
+
+/* Dark Mode - Hearts */
+body.dark-mode .heart-pixel {
+  color: #f87171;
+}
+
+body.dark-mode .heart-pixel-empty {
+  color: #4a4a6e;
+}
+
+/* Dark Mode - Word Display */
+body.dark-mode .word-display {
+  background: #0a0a15;
+  color: #a855f7;
+  border: 4px solid #4a4a6e;
+  box-shadow: inset 2px 2px 0 #05050a;
+}
+
+/* Dark Mode - Clue Area */
+body.dark-mode .clue-text {
+  background: #1a1a2e;
+  border: 3px solid #4a4a6e;
+  color: #e0e0e0;
+}
+
+/* Dark Mode - Buttons */
+body.dark-mode .pixel-btn {
+  background: #4a4a6e;
+  color: #c4a0ff;
+  border: 3px solid #6a6a8e;
+}
+
+body.dark-mode .pixel-btn:hover {
+  background: #a855f7;
+  color: #0a0a15;
+  border-color: #c4a0ff;
+}
+
+body.dark-mode .pixel-btn.primary {
+  background: #4a6e9e;
+  border-color: #6a8ebe;
+}
+
+body.dark-mode .pixel-btn.hint {
+  background: #6e4a6e;
+}
+
+body.dark-mode .pixel-btn.skip {
+  background: #4a4a4a;
+}
+
+body.dark-mode .clue-btn {
+  background: #1a1a2e;
+}
+
+/* Dark Mode - Input */
+body.dark-mode .pixel-input {
+  background: #0a0a15;
+  color: #a855f7;
+  border: 4px solid #4a4a6e;
+  box-shadow: inset 2px 2px 0 #05050a;
+}
+
+body.dark-mode .pixel-input:focus {
+  border-color: #a855f7;
+}
+
+/* Dark Mode - Message Area */
+body.dark-mode .message-area {
+  background: #1a1a2e;
+  border: 3px solid #a855f7;
+}
+
+body.dark-mode .game-message {
+  color: #a855f7;
+}
+
+/* Dark Mode - Leaderboard */
+body.dark-mode .leaderboard th,
+body.dark-mode .leaderboard td {
+  border: 2px solid #4a4a6e;
+}
+
+body.dark-mode .leaderboard th {
+  background: #1a1a2e;
+  color: #c4a0ff;
+}
+
+body.dark-mode .leaderboard tr:nth-child(even) {
+  background: #1a1a2e;
+}
+
+body.dark-mode .leaderboard tr:hover {
+  background: #4a4a6e;
+  color: #c4a0ff;
+}
+
+/* Dark Mode - Profile & Settings Cards */
+body.dark-mode .profile-card,
+body.dark-mode .settings-card {
+  background: #1a1a2e;
+  border: 4px solid #4a4a6e;
+}
+
+body.dark-mode .profile-card p {
+  border-bottom: 1px dotted #4a4a6e;
+}
+
+/* Dark Mode - Settings Items */
+body.dark-mode .setting-item {
+  background: #1a1a2e;
+  border: 3px solid #4a4a6e;
+  color: #c4a0ff;
+}
+
+body.dark-mode .setting-item input {
+  accent-color: #a855f7;
+}
+
+/* Dark Mode - Logout Button */
+body.dark-mode .logout-btn {
+  background: #4a4a6e;
+}
+
+body.dark-mode .logout-btn:hover {
+  background: #f87171;
+}
+
+/* Dark Mode - General Inputs */
+body.dark-mode input {
+  background: #0a0a15;
+  color: #a855f7;
+  border: 3px solid #4a4a6e;
+}
+
+body.dark-mode button {
+  background: #4a4a6e;
+  border: 3px solid #6a6a8e;
+  color: #c4a0ff;
+}
+
+body.dark-mode button:hover {
+  background: #a855f7;
+  color: #0a0a15;
+  border-color: #c4a0ff;
+}
+
+/* Dark Mode - Links */
+body.dark-mode a {
+  color: #a855f7;
+}
+
+body.dark-mode a:hover {
+  color: #c4a0ff;
+}
+
+/* Dark Mode - Error */
+body.dark-mode .error {
+  color: #f87171;
+}
+
+}
